@@ -24,10 +24,3 @@ Copyright (C) 2026 진 진.
 이 저장소의 모든 창작물(원고)은 [Creative Commons 저작자표시 4.0
 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)에 따라 이용할 수 있습니다.
 이용 시 출처를 `삼십이검기 © 진 진`으로 표시해 주세요.
-
-## 기여 (DCO)
-
-커밋에는 리눅스 커널 방식의 [Developer Certificate of Origin](DCO)에 따라
-`Signed-off-by`를 붙인다. `git commit -s`로 자동 추가할 수 있다.
-
-    Signed-off-by: 진 진 <juanjin.dev@gmail.com>
